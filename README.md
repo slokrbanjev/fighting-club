@@ -12,6 +12,17 @@ Voraussetzungen (einmalig)
 * Xcode Command Line Tools (für native Gems): `xcode-select --install`
 * Im Projektordner: `bundle install`
 
+Frischer Klon (neuer Rechner)
+-----------------------------
+
+`build/` ist ein eigenes Git-Repo (Branch `gh-pages`). Nach `git clone` ist der Ordner leer,
+`middleman deploy` bricht dann ab. Einmalig im Projektordner:
+
+    git clone -b gh-pages --single-branch https://github.com/slokrbanjev/fighting-club.git build
+
+Unter Windows: RubyInstaller mit DevKit (Ruby >= 3.4), vorher `git config --global core.autocrlf false`
+bzw. beim Klonen `-c core.autocrlf=false` (auch beim Klon von `build/`).
+
 Arbeiten
 --------
 
